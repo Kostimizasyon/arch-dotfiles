@@ -12,6 +12,8 @@ Button {
     icon.source: image
     icon.height: Sizes.squareIcon
     icon.width: Sizes.squareIcon
+    icon.color: Colors.foregroundColor
+    palette.buttonText: Colors.foregroundColor
 
     background: Rectangle {
 	color: "transparent"

@@ -10,4 +10,7 @@ QtObject {
 	property color activeColor : "#9ece6a"
 	property color highlightButtonColor : "white"
 
+	property color batteryButtonColor : "#73d77e"
+	property color powerButtonColor : "#e05555"
+
 }

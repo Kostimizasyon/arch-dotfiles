@@ -89,7 +89,7 @@ PopupButton {
             Text {
                 id: volumeText
                 text: "%" + volumeSlider.value.toFixed(2)
-                color: "white"
+                color: Colors.foregroundColor
             }
 
             Button {
@@ -101,6 +101,7 @@ PopupButton {
                 icon.source: root.image
                 icon.height: Sizes.squareIcon
                 icon.width:  Sizes.squareIcon
+                icon.color: Colors.foregroundColor
 
                 background: Rectangle {
                     color: "transparent"

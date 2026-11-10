@@ -98,6 +98,7 @@ Process {
 
 			Text {
 				text: ip.isVisible ? ip. ipAdress: ip.hiddenIp
+				color: Colors.foregroundColor
 				MouseArea {
 
 					hoverEnabled: true

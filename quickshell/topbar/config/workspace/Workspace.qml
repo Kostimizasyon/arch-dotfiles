@@ -8,8 +8,10 @@ import "../Sizes/"
 
 Rectangle {
 
-	width: row.implicitWidth
-	height: 30
+	implicitWidth: row.implicitWidth + 12
+	implicitHeight: Sizes.barHeight
+	width: implicitWidth
+	height: implicitHeight
 	color: Colors.backgroundColor
 	radius: Sizes.circularRadius
 
@@ -17,7 +19,7 @@ Rectangle {
 
 		id: row
 	
-		anchors.fill: parent
+		anchors.centerIn: parent
 
 		Repeater {
 			id: wsRepeater
@@ -44,7 +46,7 @@ Rectangle {
 
 				color: isActive ? Colors.activeColor : (hasItem ?  Colors.fullColor : Colors.emptyColor)
 
-				font {pixelSize: 24 ; bold: isActive}
+				font {pixelSize: 26 ; bold: isActive}
 
 				MouseArea {
 					anchors.fill: parent

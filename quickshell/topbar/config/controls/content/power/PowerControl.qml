@@ -11,6 +11,8 @@ PopupButton {
 
     id: powerButton
     icon.source: "./icons/power.png"
+    icon.color: Colors.powerButtonColor
+    palette.buttonText: Colors.powerButtonColor
 
     required property var rootWindow
     anchorWindow: rootWindow

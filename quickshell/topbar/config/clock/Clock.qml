@@ -5,11 +5,20 @@ import "../Colors/"
 import "../Sizes/"
 
 Rectangle {
+    id: root
 
-    width: 120
-    height: 30
+    implicitWidth: timeMetrics.width + 24
+    implicitHeight: Sizes.barHeight
+    width: implicitWidth
+    height: implicitHeight
     color: Colors.backgroundColor
     radius : Sizes.circularRadius
+
+    TextMetrics {
+        id: timeMetrics
+        font.pixelSize: Sizes.fontSize + 2
+        text: "88:88:88"
+    }
 
     Text {
         id: clock
@@ -19,6 +28,7 @@ Rectangle {
         anchors.centerIn: parent
         text: Qt.formatDateTime(new Date(), "HH:mm:ss")
         color: Colors.foregroundColor
+        font.pixelSize: Sizes.fontSize + 2
 
         Timer {
             id: defaultTimer

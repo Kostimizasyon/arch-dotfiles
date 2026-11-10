@@ -74,7 +74,7 @@ PopupButton {
         Text {
             id: brightnessText
             text: brightnessSlider.value.toFixed(2)
-            color: "white"
+            color: Colors.foregroundColor
         }
 
     }

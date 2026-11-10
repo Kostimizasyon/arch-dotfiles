@@ -17,6 +17,9 @@ Button {
 
     icon.height: Sizes.squareIcon
     icon.width: Sizes.squareIcon
+    icon.color: Colors.foregroundColor
+    palette.buttonText: Colors.foregroundColor
+    font.pixelSize: Sizes.fontSize
 
     text: label
     display: label === "" ? AbstractButton.IconOnly : AbstractButton.TextBesideIcon
@@ -30,7 +33,7 @@ Button {
 
     background: Rectangle {
         color: backgroundColor
-        height: 40
+        implicitHeight: Sizes.barHeight
         radius:  12   
     }
 

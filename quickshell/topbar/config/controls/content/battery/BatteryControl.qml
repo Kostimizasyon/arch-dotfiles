@@ -11,11 +11,14 @@ Button {
 
     property bool isCharging: false
     property string batteryPercent: "0"
-    property color backgroundColor: "green"
+    property color backgroundColor: Colors.backgroundColor
     property string image : "content/battery/icons/battery-30.png"
 
     icon.height: Sizes.squareIcon
     icon.width: Sizes.squareIcon
+    icon.color: Colors.batteryButtonColor
+    palette.buttonText: Colors.batteryButtonColor
+    font.pixelSize: Sizes.fontSize
 
     icon.source: image 
 
@@ -24,7 +27,7 @@ Button {
 
     background: Rectangle {
         color: parent.backgroundColor
-        height: 40
+        implicitHeight: Sizes.barHeight
         radius: 12
     }
 

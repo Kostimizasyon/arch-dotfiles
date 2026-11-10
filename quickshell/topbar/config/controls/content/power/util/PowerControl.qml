@@ -1,9 +1,11 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
+import QtQuick.Controls.impl
 import Quickshell
 import Quickshell.Io
 
+import "../../../../Colors/"
 import "../../../../Sizes/"
 
 Button {
@@ -20,15 +22,16 @@ Button {
     RowLayout {
         spacing: 5
 
-        Image {
+        IconImage {
             Layout.preferredHeight: Sizes.squareIcon
             Layout.preferredWidth: Sizes.squareIcon
             source: root.image
+            color: Colors.foregroundColor
             Layout.alignment: Qt.AlignVCenter
         }
         Text {
             text: root.label
-            color: "white"
+            color: Colors.foregroundColor
             font.pixelSize: 14
             Layout.alignment: Qt.AlignVCenter
         }

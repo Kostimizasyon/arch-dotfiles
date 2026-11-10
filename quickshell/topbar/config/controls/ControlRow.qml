@@ -7,6 +7,7 @@ import "./content/brightness/"
 import "./content/power/"
 import "./content/battery/"
 import "../Colors/"
+import "../Sizes/"
 RowLayout {
     id: root
     required property var rootWindow
@@ -14,18 +15,17 @@ RowLayout {
 
     Rectangle {
         id: background
-        required property var rootWindow
 
-        Layout.fillHeight: true
-        implicitWidth: row.implicitWidth + 20
-        implicitHeight: row.implicitHeight + 10
+        Layout.alignment: Qt.AlignVCenter
+        implicitWidth: row.implicitWidth + 24
+        implicitHeight: Sizes.barHeight
         color: Colors.backgroundColor
         radius: 8
 
         RowLayout {
             id: row
             anchors.centerIn: parent
-            spacing: 10
+            spacing: 12
 
             InternetControl { rootWindow:  root.rootWindow}
             AudioControl { rootWindow:  root.rootWindow}
@@ -37,9 +37,9 @@ RowLayout {
     Rectangle {
         id: powerBackground
 
-        Layout.fillHeight: true
+        Layout.alignment: Qt.AlignVCenter
         implicitWidth: powerRow.implicitWidth + 20
-        implicitHeight: powerRow.implicitHeight + 10
+        implicitHeight: Sizes.barHeight
         color: Colors.backgroundColor
         radius: 8
 

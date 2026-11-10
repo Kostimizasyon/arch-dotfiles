@@ -14,33 +14,32 @@ PanelWindow {
     anchors.top: true
     anchors.left: true
     anchors.right: true
-    implicitHeight: 40
+    implicitHeight: 52
 
     color: "transparent"
 
-    RowLayout {
-
+    Item {
         anchors.fill: parent
         anchors.leftMargin: 25
         anchors.rightMargin: 25
         anchors.topMargin: 10
-        spacing: 10
 
         // left group
-        Workspace {}
+        Workspace {
+            anchors.left: parent.left
+            anchors.verticalCenter: parent.verticalCenter
+        }
 
-        // spacer pushes clock to center-ish
-        Item { Layout.fillWidth: true }
+        // center group
+        Clock {
+            anchors.centerIn: parent
+        }
 
-       // right group
+        // right group
         ControlRow {
             rootWindow: root
+            anchors.right: parent.right
+            anchors.verticalCenter: parent.verticalCenter
         }
     }
-
-        Clock {
-            anchors.topMargin: 10
-            anchors.verticalCenter: parent.verticalCenter
-            anchors.horizontalCenter: parent.horizontalCenter
-        }
 }
