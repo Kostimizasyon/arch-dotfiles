@@ -4,6 +4,10 @@
 
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
+	binds = {
+		movefocus_cycles_fullscreen = true,
+	},
+
 	general = {
 		gaps_in = 5,
 		gaps_out = 20,
@@ -29,8 +33,8 @@ hl.config({
 		rounding_power = 2,
 
 		-- Change transparency of focused and unfocused windows
-		active_opacity = 1.0,
-		inactive_opacity = 1.0,
+		active_opacity = 0.93,
+		inactive_opacity = 0.89,
 
 		shadow = {
 			enabled = true,
