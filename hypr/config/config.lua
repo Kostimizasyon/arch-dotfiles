@@ -38,7 +38,7 @@ config.apps.cmdMenu = config.apps.menu .. " -show run"
 config.path.hyprConfig = " /home/gumusbulut/.config/hypr"
 config.path.qsConfig = " /home/gumusbulut/.config/quickshell/"
 config.path.ghosttyConfig = " /home/gumusbulut/.config/ghostty/config.ghostty"
-config.path.appHistoryList = "/home/gumusbulut/.config/quickshell/app-history/app-history.txt"
+config.path.appHistoryList = "/home/gumusbulut/.config/quickshell/apphistory/app-history.txt"
 
 config.commands.screenshot =
 	[[sh -c 'g=$(slurp) || exit; grim -g "$g" - | tee ~/Pictures/grim/$(date +%Y-%m-%d_%H-%M-%S).png | wl-copy']]
@@ -79,7 +79,11 @@ config.func.store_delete = function()
 		return
 	end
 
-	f:write(p.initial_title)
+	f:write(
+		table.concat({ os.date("%Y-%m-%d_%H:%M:%S"), p.title, p.class, p.initial_title, p.initial_class }, "|"),
+		"\n"
+	)
+	f:close()
 end
 
 -- fullscreen while swapping function

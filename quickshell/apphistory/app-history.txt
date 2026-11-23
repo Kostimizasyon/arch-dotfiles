@@ -1,0 +1,11 @@
+2026-11-23_10:23:35|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:26:59|nvim ~/.config/quickshell/topbar/shell-save.qml |com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:26:59|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:27:37|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:32:29|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:32:51|~/scripts/battery|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:33:11|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:34:45|🔔 ~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:36:47|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:38:23|~|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty
+2026-11-23_10:38:27|nvim|com.mitchellh.ghostty|Ghostty|com.mitchellh.ghostty

@@ -28,10 +28,6 @@ hl.bind(secondMod .. " + T", hl.dsp.exec_cmd(config.apps.tmuxTerminal))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(config.apps.nvim))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(config.rice.copyhistory))
 
--- Launch and unlaunch QS
-hl.bind(mainMod .. "+ Q + S", hl.dsp.exec_cmd(config.rice.topbar))
-hl.bind(secondMod .. "+ Q + S", hl.dsp.exec_cmd("pkill qs"))
-
 --App launchers
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(config.apps.appMenu))
 hl.bind(secondMod .. " + space", hl.dsp.exec_cmd(config.apps.cmdMenu))

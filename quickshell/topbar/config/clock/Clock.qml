@@ -7,6 +7,19 @@ import "../Sizes/"
 Rectangle {
     id: root
 
+    property bool powerSaveMode: false
+    readonly property string timeFormat: powerSaveMode ? "HH:mm" : "HH:mm:ss"
+
+    function formatTime() {
+        return Qt.formatDateTime(new Date(), timeFormat)
+    }
+
+    onPowerSaveModeChanged: {
+        if (!clock.showDate) {
+            clock.text = formatTime()
+        }
+    }
+
     implicitWidth: timeMetrics.width + 24
     implicitHeight: Sizes.barHeight
     width: implicitWidth
@@ -17,7 +30,7 @@ Rectangle {
     TextMetrics {
         id: timeMetrics
         font.pixelSize: Sizes.fontSize + 2
-        text: "88:88:88"
+        text: root.powerSaveMode ? "88:88" : "88:88:88"
     }
 
     Text {
@@ -26,17 +39,17 @@ Rectangle {
         property bool showDate : false
 
         anchors.centerIn: parent
-        text: Qt.formatDateTime(new Date(), "HH:mm:ss")
+        text: root.formatTime()
         color: Colors.foregroundColor
         font.pixelSize: Sizes.fontSize + 2
 
         Timer {
             id: defaultTimer
-            interval: 1000
+            interval: root.powerSaveMode ? 45000 : 1000
             running: true
             repeat: true
-            onTriggered:   {
-                   clock.text = Qt.formatDateTime(new Date(), "HH:mm:ss")
+            onTriggered: {
+                clock.text = root.formatTime()
             }
         }
         
@@ -45,7 +58,7 @@ Rectangle {
             interval: 5000
             running: false
             onTriggered: {
-                clock.text = Qt.formatDateTime(new Date(), "HH:mm:ss")
+                clock.text = root.formatTime()
                 clock.showDate = false
                 defaultTimer.start()
             }
@@ -64,7 +77,7 @@ Rectangle {
             }
             else {
                     clock.showDate = false
-                    clock.text = Qt.formatDateTime(new Date(), "HH:mm:ss")
+                    clock.text = root.formatTime()
                     dateTimer.stop()
                     defaultTimer.start()
             }

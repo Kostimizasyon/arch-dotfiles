@@ -9,6 +9,7 @@ import "../../../Sizes/"
 Button {
     id: batteryControl
 
+    property bool powerSaveMode: false
     property bool isCharging: false
     property string batteryPercent: "0"
     property color backgroundColor: Colors.backgroundColor
@@ -90,7 +91,7 @@ Button {
     }
 
     Timer {
-        interval: 1000 * 30
+        interval: batteryControl.powerSaveMode ? 1000 * 180 : 1000 * 30
         running: true
         repeat: true
         triggeredOnStart: true
